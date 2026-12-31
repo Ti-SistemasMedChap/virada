@@ -19,15 +19,15 @@ Se a net estiver lenta, baixe [a versão menor, sem o vídeo reserva de 10 minut
 
 ### [CLIQUE AQUI PARA BAIXAR A RETROSPECTIVA](https://github.com/omni-tisistemas/virada/releases/latest/download/Retrospectiva-7-anos-Telao.mp4)
 
-Tem 7 minutos e 1 segundo, em Full HD e **com som**. O arquivo tem 713 MB.
+Tem 7 minutos e 14 segundos, em Full HD e **com som**. O arquivo tem 739 MB.
 
-Se o computador da igreja for fraco ou a net estiver lenta, baixe [a versão leve](https://github.com/omni-tisistemas/virada/releases/latest/download/Retrospectiva-7-anos-Telao-LEVE.mp4) (212 MB). É o mesmo vídeo.
+Se o computador da igreja for fraco ou a net estiver lenta, baixe [a versão leve](https://github.com/omni-tisistemas/virada/releases/latest/download/Retrospectiva-7-anos-Telao-LEVE.mp4) (219 MB). É o mesmo vídeo.
 
 ### Como colocar a retrospectiva no Holyrics
 
 **Antes do culto:**
 
-1. Espere o download terminar. Se você baixou antes das 14h20 do dia 31/12, baixe de novo, porque a narração mudou.
+1. Espere o download terminar. Se você baixou antes das 16h50 do dia 31/12, baixe de novo, porque o final e a narração mudaram.
 2. Abra o Holyrics e arraste o vídeo para a **aba de vídeos**.
 3. No player, deixe o botão **REPETIR desligado**. Este vídeo toca uma vez só.
 4. Dê play uma vez no telão. Confira se a imagem aparece na tela toda e se a voz sai na caixa de som da igreja.
@@ -36,7 +36,7 @@ Se o computador da igreja for fraco ou a net estiver lenta, baixe [a versão lev
 
 1. Pare a música que estiver tocando. O vídeo já tem narração e hino.
 2. Clique no vídeo na aba de vídeos e dê play.
-3. Deixe tocar até o fim. São 7 minutos e 1 segundo, e ele termina com o "VIRA 27".
+3. Deixe tocar até o fim. São 7 minutos e 14 segundos. Depois do "VIRA 27" ainda entra a logo da igreja, então não corte antes.
 4. Para voltar ao fundo "Culto da Virada", dê play nele de novo ou aperte **Shift + F8**, se você usou o Jeito 2 explicado abaixo.
 
 **Se o vídeo travar**, use a versão leve.
