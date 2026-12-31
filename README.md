@@ -12,3 +12,56 @@ LEIA!
 4. Só depois arraste os vídeos para o Holyrics. Não use os vídeos de dentro do zip.
 
 Se a net estiver lenta, baixe [a versão menor, sem o vídeo reserva de 10 minutos](https://github.com/omni-tisistemas/virada/releases/latest/download/Culto-da-Virada-Telao-SEM-RESERVA.zip) (0,5 GB).
+
+---
+
+## Vídeo da retrospectiva dos 7 anos
+
+### [CLIQUE AQUI PARA BAIXAR A RETROSPECTIVA](https://github.com/omni-tisistemas/virada/releases/latest/download/Retrospectiva-7-anos-Telao.mp4)
+
+Tem 6 minutos e 17 segundos, em Full HD e **com som**. O arquivo tem 642 MB.
+
+Se o computador da igreja for fraco ou a net estiver lenta, baixe [a versão leve](https://github.com/omni-tisistemas/virada/releases/latest/download/Retrospectiva-7-anos-Telao-LEVE.mp4) (191 MB). É o mesmo vídeo.
+
+1. Espere o download terminar.
+2. Arraste o vídeo para a aba de vídeos do Holyrics.
+3. Deixe o botão **REPETIR desligado**.
+4. Antes do culto, dê play uma vez no telão e confira a imagem e o som.
+
+---
+
+## Como deixar o "Culto da Virada" se mexendo de fundo no telão
+
+É o vídeo em que as letras douradas ficam se mexendo. Ele não tem som e recomeça sem dar pulo, então pode ficar horas na tela.
+
+**Qual arquivo usar:** o `1 - CULTO DA VIRADA (repetir).mp4`, que está dentro da pasta com tudo. Se quiser só ele, baixe [o fundo animado sozinho, em versão leve](https://github.com/omni-tisistemas/virada/releases/latest/download/Fundo-Culto-da-Virada-LEVE.mp4) (14 MB).
+
+### Jeito 1: o mais rápido
+
+1. Arraste o vídeo para a aba de vídeos do Holyrics.
+2. Dê play nele.
+3. No player, ligue o botão **REPETIR** (repetir 1).
+
+Quando você abrir uma música ou outro vídeo, dê play neste de novo para o fundo voltar.
+
+### Jeito 2: como papel de parede do Holyrics
+
+Prepare uma vez, antes do culto:
+
+1. Abra as configurações da **barra de favoritos** e ative o item **wallpaper** (papel de parede).
+2. Na barra de favoritos, clique com o **botão direito** em cima do **wallpaper** e escolha **editar**.
+3. Selecione o vídeo do Culto da Virada e clique em **salvar**.
+
+Durante o culto:
+
+- Para mostrar o fundo, clique no item **wallpaper** ou aperte **Shift + F8**.
+- Quando acabar uma música ou um versículo, aperte **Shift + F8** em vez de **ESC**. O ESC só fecha a letra, e o vídeo não volta.
+
+### Se o vídeo travar ou a tela ficar preta
+
+1. Troque pela versão leve do vídeo.
+2. Veja se o Holyrics instalado é o de 64 bits.
+
+Para letra de música, use outro fundo. O nome "Culto da Virada" fica no meio da tela e atrapalha a leitura.
+
+O passo a passo do Jeito 2 é da [ajuda oficial do Holyrics](https://holyrics.com.br/tips/faq.html), perguntas 3 e 6.
