@@ -19,9 +19,9 @@ Se a net estiver lenta, baixe [a versão menor, sem o vídeo reserva de 10 minut
 
 ### [CLIQUE AQUI PARA BAIXAR A RETROSPECTIVA](https://github.com/omni-tisistemas/virada/releases/latest/download/Retrospectiva-7-anos-Telao.mp4)
 
-Tem 6 minutos e 17 segundos, em Full HD e **com som**. O arquivo tem 642 MB.
+Tem 7 minutos e 1 segundo, em Full HD e **com som**. O arquivo tem 713 MB.
 
-Se o computador da igreja for fraco ou a net estiver lenta, baixe [a versão leve](https://github.com/omni-tisistemas/virada/releases/latest/download/Retrospectiva-7-anos-Telao-LEVE.mp4) (191 MB). É o mesmo vídeo.
+Se o computador da igreja for fraco ou a net estiver lenta, baixe [a versão leve](https://github.com/omni-tisistemas/virada/releases/latest/download/Retrospectiva-7-anos-Telao-LEVE.mp4) (212 MB). É o mesmo vídeo.
 
 1. Espere o download terminar.
 2. Arraste o vídeo para a aba de vídeos do Holyrics.
